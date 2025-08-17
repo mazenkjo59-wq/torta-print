@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>طابعة تورته كيك - Pro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>طابعة تورته كيك</header>
+
+    <div class="main-container">
+        <div id="workspace" class="workspace"></div>
+
+        <div class="controls-panel">
+            <input type="file" id="fileInput" multiple>
+            <button id="deleteBtn"><i class="fas fa-trash-alt"></i> حذف الصورة</button>
+            <button id="saveBtn"><i class="fas fa-save"></i> حفظ الصور</button>
+
+            <div class="resize-controls">
+                <label>العرض (سم): <input type="number" id="widthInput"></label>
+                <label>الارتفاع (سم): <input type="number" id="heightInput"></label>
+                <button id="applyResize"><i class="fas fa-arrows-alt-h"></i> تطبيق</button>
+            </div>
+
+            <label class="auto-scale">
+                <input type="checkbox" id="autoScaleCheckbox" checked>
+                تعديل العرض تلقائيًا عند تغيير الارتفاع
+            </label>
+        </div>
+    </div>
+
+    <footer>جميع الحقوق محفوظة © by med Mazen Kjo</footer>
+    <script src="script.js"></script>
+</body>
+</html>

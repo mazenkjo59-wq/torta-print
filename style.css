@@ -1,0 +1,85 @@
+body {
+    margin: 0;
+    font-family: 'Cairo', 'Poppins', sans-serif;
+    background-color: #181818;
+    color: #e0e0e0;
+}
+header {
+    width: 100%;
+    background-color: #1f1f1f;
+    color: #00bfff;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+footer {
+    width: 100%;
+    background-color: #1f1f1f;
+    color: #a0a0a0;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 0.9em;
+}
+.main-container {
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+.workspace {
+    width: 210mm;
+    height: 297mm;
+    background-color: #1b1b1b;
+    border: 3px dashed #00bfff;
+    position: relative;
+    overflow: hidden;
+}
+.controls-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: #222222;
+    padding: 15px;
+    border-radius: 8px;
+    min-width: 200px;
+}
+.controls-panel button {
+    background-color: #00bfff;
+    color: #181818;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    font-family: 'Cairo', 'Poppins', sans-serif;
+}
+.controls-panel button:hover {
+    background-color: #33ccff;
+}
+.resize-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.resize-controls input {
+    width: 80px;
+}
+.auto-scale {
+    margin-top: 10px;
+    font-size: 0.9em;
+}
+.workspace img {
+    position: absolute;
+    max-width: 100%;
+    max-height: 100%;
+    cursor: grab;
+    border: 1px solid #3c3c3c;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+}
+@media screen and (max-width: 768px) {
+    .main-container { flex-direction: column; align-items: center; }
+    .controls-panel { flex-direction: row; flex-wrap: wrap; justify-content: center; }
+    .workspace { width: 95%; height: auto; aspect-ratio: 210 / 297; }
+}
